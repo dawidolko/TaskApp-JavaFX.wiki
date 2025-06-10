@@ -7,37 +7,37 @@
 <h2>🚀 Quick Navigation</h2>
 <h3>📖 <strong>Getting Started</strong></h3>
 <ul>
-<li>[[Installation Guide]] - Step-by-step setup instructions</li>
-<li>[[Quick Start Tutorial]] - Get up and running in 5 minutes</li>
-<li>[[System Requirements]] - Hardware and software prerequisites</li>
+<li><a href="https://claude.ai/chat/Installation-Guide">Installation Guide</a> - Step-by-step setup instructions</li>
+<li><a href="https://claude.ai/chat/Quick-Start-Tutorial">Quick Start Tutorial</a> - Get up and running in 5 minutes</li>
+<li><a href="https://claude.ai/chat/System-Requirements">System Requirements</a> - Hardware and software prerequisites</li>
 </ul>
 <h3>👥 <strong>User Guides</strong></h3>
 <ul>
-<li>[[Administrator Manual]] - Complete admin functionality guide</li>
-<li>[[Manager Guide]] - Team and project management</li>
-<li>[[User Guide]] - Employee task management</li>
-<li>[[Authentication Guide]] - Login and account creation</li>
+<li><a href="https://claude.ai/chat/Administrator-Manual">Administrator Manual</a> - Complete admin functionality guide</li>
+<li><a href="https://claude.ai/chat/Manager-Guide">Manager Guide</a> - Team and project management</li>
+<li><a href="https://claude.ai/chat/User-Guide">User Guide</a> - Employee task management</li>
+<li><a href="https://claude.ai/chat/Authentication-Guide">Authentication &amp; Registration</a> - Login and account creation</li>
 </ul>
 <h3>🛠️ <strong>Development</strong></h3>
 <ul>
-<li>[[Project Structure]] - Codebase organization</li>
-<li>[[Architecture Overview]] - System design principles</li>
-<li>[[Database Schema]] - ERD and table structures</li>
-<li>[[API Documentation]] - Internal API reference</li>
+<li><a href="https://claude.ai/chat/Project-Structure">Project Structure</a> - Codebase organization</li>
+<li><a href="https://claude.ai/chat/Architecture-Overview">Architecture Overview</a> - System design principles</li>
+<li><a href="https://claude.ai/chat/Database-Schema">Database Schema</a> - ERD and table structures</li>
+<li><a href="https://claude.ai/chat/API-Documentation">API Documentation</a> - Internal API reference</li>
 </ul>
 <h3>🎨 <strong>Design &amp; UML</strong></h3>
 <ul>
-<li>[[Use Cases]] - System functionality overview</li>
-<li>[[Activity Diagrams]] - Process flows</li>
-<li>[[Sequence Diagrams]] - System interactions</li>
-<li>[[UI UX Design]] - Interface guidelines</li>
+<li><a href="https://claude.ai/chat/Use-Cases">Use Cases</a> - System functionality overview</li>
+<li><a href="https://claude.ai/chat/Activity-Diagrams">Activity Diagrams</a> - Process flows</li>
+<li><a href="https://claude.ai/chat/Sequence-Diagrams">Sequence Diagrams</a> - System interactions</li>
+<li><a href="https://claude.ai/chat/UI-UX-Design">UI/UX Design</a> - Interface guidelines</li>
 </ul>
 <h3>🔧 <strong>Configuration</strong></h3>
 <ul>
-<li>[[Database Setup]] - SQL configuration and migration</li>
-<li>[[Application Settings]] - System configuration</li>
-<li>[[Role Management]] - User permissions and roles</li>
-<li>[[Backup Restore]] - Data management</li>
+<li><a href="https://claude.ai/chat/Database-Setup">Database Setup</a> - SQL configuration and migration</li>
+<li><a href="https://claude.ai/chat/Application-Settings">Application Settings</a> - System configuration</li>
+<li><a href="https://claude.ai/chat/Role-Management">Role Management</a> - User permissions and roles</li>
+<li><a href="https://claude.ai/chat/Backup-Restore">Backup &amp; Restore</a> - Data management</li>
 </ul>
 <hr>
 <h2>🌟 Key Features Overview</h2>
@@ -56,9 +56,9 @@ Feature | Description | User Roles
 <h2>📞 Support &amp; Resources</h2>
 <h3>🆘 <strong>Need Help?</strong></h3>
 <ul>
-<li>Check the [[FAQ]] for common questions</li>
-<li>Browse [[Troubleshooting]] for known issues</li>
-<li>Review [[Code Examples]] for implementation details</li>
+<li>Check the <a href="https://claude.ai/chat/FAQ">FAQ</a> for common questions</li>
+<li>Browse <a href="https://claude.ai/chat/Troubleshooting">Troubleshooting</a> for known issues</li>
+<li>Review <a href="https://claude.ai/chat/Code-Examples">Code Examples</a> for implementation details</li>
 </ul>
 <h3>📚 <strong>Additional Resources</strong></h3>
 <ul>
@@ -85,33 +85,33 @@ Feature | Description | User Roles
 ## 🚀 Quick Navigation
 
 ### 📖 **Getting Started**
-- [[Installation Guide]] - Step-by-step setup instructions
-- [[Quick Start Tutorial]] - Get up and running in 5 minutes
-- [[System Requirements]] - Hardware and software prerequisites
+- [[Installation Guide](https://claude.ai/chat/Installation-Guide)](Installation-Guide) - Step-by-step setup instructions
+- [[Quick Start Tutorial](https://claude.ai/chat/Quick-Start-Tutorial)](Quick-Start-Tutorial) - Get up and running in 5 minutes
+- [[System Requirements](https://claude.ai/chat/System-Requirements)](System-Requirements) - Hardware and software prerequisites
 
 ### 👥 **User Guides**
-- [[Administrator Manual]] - Complete admin functionality guide
-- [[Manager Guide]] - Team and project management
-- [[User Guide]] - Employee task management
-- [[Authentication Guide]] - Login and account creation
+- [[Administrator Manual](https://claude.ai/chat/Administrator-Manual)](Administrator-Manual) - Complete admin functionality guide
+- [[Manager Guide](https://claude.ai/chat/Manager-Guide)](Manager-Guide) - Team and project management
+- [[User Guide](https://claude.ai/chat/User-Guide)](User-Guide) - Employee task management
+- [[Authentication & Registration](https://claude.ai/chat/Authentication-Guide)](Authentication-Guide) - Login and account creation
 
 ### 🛠️ **Development**
-- [[Project Structure]] - Codebase organization
-- [[Architecture Overview]] - System design principles
-- [[Database Schema]] - ERD and table structures
-- [[API Documentation]] - Internal API reference
+- [[Project Structure](https://claude.ai/chat/Project-Structure)](Project-Structure) - Codebase organization
+- [[Architecture Overview](https://claude.ai/chat/Architecture-Overview)](Architecture-Overview) - System design principles
+- [[Database Schema](https://claude.ai/chat/Database-Schema)](Database-Schema) - ERD and table structures
+- [[API Documentation](https://claude.ai/chat/API-Documentation)](API-Documentation) - Internal API reference
 
 ### 🎨 **Design & UML**
-- [[Use Cases]] - System functionality overview
-- [[Activity Diagrams]] - Process flows
-- [[Sequence Diagrams]] - System interactions
-- [[UI UX Design]] - Interface guidelines
+- [[Use Cases](https://claude.ai/chat/Use-Cases)](Use-Cases) - System functionality overview
+- [[Activity Diagrams](https://claude.ai/chat/Activity-Diagrams)](Activity-Diagrams) - Process flows
+- [[Sequence Diagrams](https://claude.ai/chat/Sequence-Diagrams)](Sequence-Diagrams) - System interactions
+- [[UI/UX Design](https://claude.ai/chat/UI-UX-Design)](UI-UX-Design) - Interface guidelines
 
 ### 🔧 **Configuration**
-- [[Database Setup]] - SQL configuration and migration
-- [[Application Settings]] - System configuration
-- [[Role Management]] - User permissions and roles
-- [[Backup Restore]] - Data management
+- [[Database Setup](https://claude.ai/chat/Database-Setup)](Database-Setup) - SQL configuration and migration
+- [[Application Settings](https://claude.ai/chat/Application-Settings)](Application-Settings) - System configuration
+- [[Role Management](https://claude.ai/chat/Role-Management)](Role-Management) - User permissions and roles
+- [[Backup & Restore](https://claude.ai/chat/Backup-Restore)](Backup-Restore) - Data management
 
 ---
 
@@ -217,9 +217,9 @@ This project is developed as part of the **Team Programming** course with the fo
 ## 📞 Support & Resources
 
 ### 🆘 **Need Help?**
-- Check the [[FAQ]] for common questions
-- Browse [[Troubleshooting]] for known issues
-- Review [[Code Examples]] for implementation details
+- Check the [[FAQ](https://claude.ai/chat/FAQ)](FAQ) for common questions
+- Browse [[Troubleshooting](https://claude.ai/chat/Troubleshooting)](Troubleshooting) for known issues
+- Review [[Code Examples](https://claude.ai/chat/Code-Examples)](Code-Examples) for implementation details
 
 ### 📚 **Additional Resources**
 - [[JavaFX Documentation](https://openjfx.io/javadoc/17/)](https://openjfx.io/javadoc/17/)
