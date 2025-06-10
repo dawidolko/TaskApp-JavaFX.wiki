@@ -154,25 +154,6 @@ Feature | Description | User Roles
 
 ---
 
-## 📱 Screenshot Gallery
-
-### Main Interfaces
-| Login | Registration | Admin Dashboard |
-|-------|--------------|-----------------|
-| ![Login](GUI/IMG/Login.png) | ![Registration](GUI/IMG/Registration.png) | ![Admin Dashboard](GUI/IMG/DashboardAdmin.png) |
-
-### Task Management
-| Adding Tasks | Task Editing | Task Overview |
-|--------------|--------------|---------------|
-| ![Adding Tasks](GUI/IMG/AddingTasks.png) | ![Edit Task](GUI/IMG/EditTask.png) | ![User Dashboard](GUI/IMG/UserDashboard.png) |
-
-### Team Management
-| Team Creation | Team Editing | Employee Management |
-|---------------|--------------|-------------------|
-| ![Team Creation](GUI/IMG/AdminTeamCreation.png) | ![Team Editing](GUI/IMG/AdminEditTeam.png) | ![Employee Admin](GUI/IMG/EmployeeAdmin.png) |
-
----
-
 ## 🏗️ Technical Architecture
 
 ```mermaid
