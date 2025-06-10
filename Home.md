@@ -159,17 +159,17 @@ Feature | Description | User Roles
 ### Main Interfaces
 | Login | Registration | Admin Dashboard |
 |-------|--------------|-----------------|
-| ![Login](GUI/Login.png) | ![Registration](GUI/Registration.png) | ![Admin Dashboard](GUI/DashboardAdmin.png) |
+| ![Login](GUI/IMG/Login.png) | ![Registration](GUI/IMG/Registration.png) | ![Admin Dashboard](GUI/IMG/DashboardAdmin.png) |
 
 ### Task Management
 | Adding Tasks | Task Editing | Task Overview |
 |--------------|--------------|---------------|
-| ![Adding Tasks](GUI/AddingTasks.png) | ![Edit Task](GUI/EditTask.png) | ![User Dashboard](GUI/UserDashboard.png) |
+| ![Adding Tasks](GUI/IMG/AddingTasks.png) | ![Edit Task](GUI/IMG/EditTask.png) | ![User Dashboard](GUI/IMG/UserDashboard.png) |
 
 ### Team Management
 | Team Creation | Team Editing | Employee Management |
 |---------------|--------------|-------------------|
-| ![Team Creation](GUI/AdminTeamCreation.png) | ![Team Editing](GUI/AdminEditTeam.png) | ![Employee Admin](GUI/EmployeeAdmin.png) |
+| ![Team Creation](GUI/IMG/AdminTeamCreation.png) | ![Team Editing](GUI/IMG/AdminEditTeam.png) | ![Employee Admin](GUI/IMG/EmployeeAdmin.png) |
 
 ---
 
