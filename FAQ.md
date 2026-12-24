@@ -2,7 +2,7 @@
 
 ### Which Java version do I need?
 
-JDK 21. The README badge says Java 17+, but `pom.xml` compiles with `source` and `target` 21 and the Docker image uses Temurin 21.
+JDK 21. `pom.xml` compiles with `source` and `target` 21 and the Docker image uses Temurin 21.
 
 ### Do I need MariaDB to try the app?
 
