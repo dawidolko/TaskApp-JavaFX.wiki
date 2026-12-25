@@ -1,3 +1,5 @@
+![TaskApp-JavaFX: a picture of the project above a band with its logo, its name and dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/TaskApp-JavaFX/images/banner.jpg)
+
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Welcome to the TaskApp-JavaFX wiki!</h1>
@@ -7,37 +9,37 @@
 <h2>🚀 Quick Navigation</h2>
 <h3>📖 <strong>Getting Started</strong></h3>
 <ul>
-<li><a href="https://claude.ai/chat/Installation-Guide">Installation Guide</a> - Step-by-step setup instructions</li>
-<li><a href="https://claude.ai/chat/Quick-Start-Tutorial">Quick Start Tutorial</a> - Get up and running in 5 minutes</li>
-<li><a href="https://claude.ai/chat/System-Requirements">System Requirements</a> - Hardware and software prerequisites</li>
+<li><a href="https://github.com/dawidolko/TaskApp-JavaFX/wiki/Getting-Started">Installation Guide</a> - Step-by-step setup instructions</li>
+<li><a href="https://github.com/dawidolko/TaskApp-JavaFX/wiki/Getting-Started#run">Quick Start Tutorial</a> - Get up and running in 5 minutes</li>
+<li><a href="https://github.com/dawidolko/TaskApp-JavaFX/wiki/Getting-Started#prerequisites">System Requirements</a> - Hardware and software prerequisites</li>
 </ul>
 <h3>👥 <strong>User Guides</strong></h3>
 <ul>
-<li><a href="https://claude.ai/chat/Administrator-Manual">Administrator Manual</a> - Complete admin functionality guide</li>
-<li><a href="https://claude.ai/chat/Manager-Guide">Manager Guide</a> - Team and project management</li>
-<li><a href="https://claude.ai/chat/User-Guide">User Guide</a> - Employee task management</li>
-<li><a href="https://claude.ai/chat/Authentication-Guide">Authentication &amp; Registration</a> - Login and account creation</li>
+<li><a href="https://github.com/dawidolko/TaskApp-JavaFX/blob/main/DOC/__Manual.docx">Administrator Manual</a> - Complete admin functionality guide</li>
+<li><a href="https://github.com/dawidolko/TaskApp-JavaFX/blob/main/DOC/__Manual.docx">Manager Guide</a> - Team and project management</li>
+<li><a href="https://github.com/dawidolko/TaskApp-JavaFX/blob/main/DOC/__Manual.docx">User Guide</a> - Employee task management</li>
+<li><a href="https://github.com/dawidolko/TaskApp-JavaFX/blob/main/DOC/__Manual.docx">Authentication &amp; Registration</a> - Login and account creation</li>
 </ul>
 <h3>🛠️ <strong>Development</strong></h3>
 <ul>
-<li><a href="https://claude.ai/chat/Project-Structure">Project Structure</a> - Codebase organization</li>
-<li><a href="https://claude.ai/chat/Architecture-Overview">Architecture Overview</a> - System design principles</li>
-<li><a href="https://claude.ai/chat/Database-Schema">Database Schema</a> - ERD and table structures</li>
-<li><a href="https://claude.ai/chat/API-Documentation">API Documentation</a> - Internal API reference</li>
+<li><a href="https://github.com/dawidolko/TaskApp-JavaFX/wiki/Architecture#folder-structure">Project Structure</a> - Codebase organization</li>
+<li><a href="https://github.com/dawidolko/TaskApp-JavaFX/wiki/Architecture#main-modules">Architecture Overview</a> - System design principles</li>
+<li><a href="https://github.com/dawidolko/TaskApp-JavaFX/wiki/Architecture#schema">Database Schema</a> - ERD and table structures</li>
+<li><a href="https://github.com/dawidolko/TaskApp-JavaFX/tree/main/JAVA_DOCS">API Documentation</a> - Internal API reference</li>
 </ul>
 <h3>🎨 <strong>Design &amp; UML</strong></h3>
 <ul>
-<li><a href="https://claude.ai/chat/Use-Cases">Use Cases</a> - System functionality overview</li>
-<li><a href="https://claude.ai/chat/Activity-Diagrams">Activity Diagrams</a> - Process flows</li>
-<li><a href="https://claude.ai/chat/Sequence-Diagrams">Sequence Diagrams</a> - System interactions</li>
-<li><a href="https://claude.ai/chat/UI-UX-Design">UI/UX Design</a> - Interface guidelines</li>
+<li><a href="https://github.com/dawidolko/TaskApp-JavaFX/blob/main/UML/UseCaseDiagram.png">Use Cases</a> - System functionality overview</li>
+<li><a href="https://github.com/dawidolko/TaskApp-JavaFX/tree/main/UML">Activity Diagrams</a> - Process flows</li>
+<li><a href="https://github.com/dawidolko/TaskApp-JavaFX/tree/main/UML">Sequence Diagrams</a> - System interactions</li>
+<li><a href="https://github.com/dawidolko/TaskApp-JavaFX/tree/main/GUI/IMG">UI/UX Design</a> - Interface guidelines</li>
 </ul>
 <h3>🔧 <strong>Configuration</strong></h3>
 <ul>
-<li><a href="https://claude.ai/chat/Database-Setup">Database Setup</a> - SQL configuration and migration</li>
-<li><a href="https://claude.ai/chat/Application-Settings">Application Settings</a> - System configuration</li>
-<li><a href="https://claude.ai/chat/Role-Management">Role Management</a> - User permissions and roles</li>
-<li><a href="https://claude.ai/chat/Backup-Restore">Backup &amp; Restore</a> - Data management</li>
+<li><a href="https://github.com/dawidolko/TaskApp-JavaFX/wiki/Getting-Started#database-mariadb-mode">Database Setup</a> - SQL configuration and migration</li>
+<li><a href="https://github.com/dawidolko/TaskApp-JavaFX/wiki/Deployment#environment-variables">Application Settings</a> - System configuration</li>
+<li><a href="https://github.com/dawidolko/TaskApp-JavaFX/wiki/FAQ#how-do-roles-map-to-dashboards">Role Management</a> - User permissions and roles</li>
+<li><a href="https://github.com/dawidolko/TaskApp-JavaFX/tree/main/SQL">Backup &amp; Restore</a> - Data management</li>
 </ul>
 <hr>
 <h2>🌟 Key Features Overview</h2>
@@ -56,9 +58,9 @@ Feature | Description | User Roles
 <h2>📞 Support &amp; Resources</h2>
 <h3>🆘 <strong>Need Help?</strong></h3>
 <ul>
-<li>Check the <a href="https://claude.ai/chat/FAQ">FAQ</a> for common questions</li>
-<li>Browse <a href="https://claude.ai/chat/Troubleshooting">Troubleshooting</a> for known issues</li>
-<li>Review <a href="https://claude.ai/chat/Code-Examples">Code Examples</a> for implementation details</li>
+<li>Check the <a href="https://github.com/dawidolko/TaskApp-JavaFX/wiki/FAQ">FAQ</a> for common questions</li>
+<li>Browse <a href="https://github.com/dawidolko/TaskApp-JavaFX/wiki/FAQ">Troubleshooting</a> for known issues</li>
+<li>Review <a href="https://github.com/dawidolko/TaskApp-JavaFX/tree/main/CODE/App/src/main/java">Code Examples</a> for implementation details</li>
 </ul>
 <h3>📚 <strong>Additional Resources</strong></h3>
 <ul>
@@ -67,7 +69,7 @@ Feature | Description | User Roles
 <li><a href="https://www.sqlstyle.guide/">SQL Best Practices</a></li>
 </ul>
 <h3>🐛 <strong>Report Issues</strong></h3>
-<p>Found a bug or have a feature request? Please check our <a href="https://github.com/your-repo/issues">Issues</a> page.</p>
+<p>Found a bug or have a feature request? Please check our <a href="https://github.com/dawidolko/TaskApp-JavaFX/issues">Issues</a> page.</p>
 <hr>
 <h2>📄 <strong>License</strong></h2>
 <p>This project is developed for educational purposes as part of the Team Programming coursework.</p>
@@ -85,33 +87,33 @@ Feature | Description | User Roles
 ## 🚀 Quick Navigation
 
 ### 📖 **Getting Started**
-- [[Installation Guide](https://claude.ai/chat/Installation-Guide)](Installation-Guide) - Step-by-step setup instructions
-- [[Quick Start Tutorial](https://claude.ai/chat/Quick-Start-Tutorial)](Quick-Start-Tutorial) - Get up and running in 5 minutes
-- [[System Requirements](https://claude.ai/chat/System-Requirements)](System-Requirements) - Hardware and software prerequisites
+- [Installation Guide](https://github.com/dawidolko/TaskApp-JavaFX/wiki/Getting-Started) - Step-by-step setup instructions
+- [Quick Start Tutorial](https://github.com/dawidolko/TaskApp-JavaFX/wiki/Getting-Started#run) - Get up and running in 5 minutes
+- [System Requirements](https://github.com/dawidolko/TaskApp-JavaFX/wiki/Getting-Started#prerequisites) - Hardware and software prerequisites
 
 ### 👥 **User Guides**
-- [[Administrator Manual](https://claude.ai/chat/Administrator-Manual)](Administrator-Manual) - Complete admin functionality guide
-- [[Manager Guide](https://claude.ai/chat/Manager-Guide)](Manager-Guide) - Team and project management
-- [[User Guide](https://claude.ai/chat/User-Guide)](User-Guide) - Employee task management
-- [[Authentication & Registration](https://claude.ai/chat/Authentication-Guide)](Authentication-Guide) - Login and account creation
+- [Administrator Manual](https://github.com/dawidolko/TaskApp-JavaFX/blob/main/DOC/__Manual.docx) - Complete admin functionality guide
+- [Manager Guide](https://github.com/dawidolko/TaskApp-JavaFX/blob/main/DOC/__Manual.docx) - Team and project management
+- [User Guide](https://github.com/dawidolko/TaskApp-JavaFX/blob/main/DOC/__Manual.docx) - Employee task management
+- [Authentication & Registration](https://github.com/dawidolko/TaskApp-JavaFX/blob/main/DOC/__Manual.docx) - Login and account creation
 
 ### 🛠️ **Development**
-- [[Project Structure](https://claude.ai/chat/Project-Structure)](Project-Structure) - Codebase organization
-- [[Architecture Overview](https://claude.ai/chat/Architecture-Overview)](Architecture-Overview) - System design principles
-- [[Database Schema](https://claude.ai/chat/Database-Schema)](Database-Schema) - ERD and table structures
-- [[API Documentation](https://claude.ai/chat/API-Documentation)](API-Documentation) - Internal API reference
+- [Project Structure](https://github.com/dawidolko/TaskApp-JavaFX/wiki/Architecture#folder-structure) - Codebase organization
+- [Architecture Overview](https://github.com/dawidolko/TaskApp-JavaFX/wiki/Architecture#main-modules) - System design principles
+- [Database Schema](https://github.com/dawidolko/TaskApp-JavaFX/wiki/Architecture#schema) - ERD and table structures
+- [API Documentation](https://github.com/dawidolko/TaskApp-JavaFX/tree/main/JAVA_DOCS) - Internal API reference
 
 ### 🎨 **Design & UML**
-- [[Use Cases](https://claude.ai/chat/Use-Cases)](Use-Cases) - System functionality overview
-- [[Activity Diagrams](https://claude.ai/chat/Activity-Diagrams)](Activity-Diagrams) - Process flows
-- [[Sequence Diagrams](https://claude.ai/chat/Sequence-Diagrams)](Sequence-Diagrams) - System interactions
-- [[UI/UX Design](https://claude.ai/chat/UI-UX-Design)](UI-UX-Design) - Interface guidelines
+- [Use Cases](https://github.com/dawidolko/TaskApp-JavaFX/blob/main/UML/UseCaseDiagram.png) - System functionality overview
+- [Activity Diagrams](https://github.com/dawidolko/TaskApp-JavaFX/tree/main/UML) - Process flows
+- [Sequence Diagrams](https://github.com/dawidolko/TaskApp-JavaFX/tree/main/UML) - System interactions
+- [UI/UX Design](https://github.com/dawidolko/TaskApp-JavaFX/tree/main/GUI/IMG) - Interface guidelines
 
 ### 🔧 **Configuration**
-- [[Database Setup](https://claude.ai/chat/Database-Setup)](Database-Setup) - SQL configuration and migration
-- [[Application Settings](https://claude.ai/chat/Application-Settings)](Application-Settings) - System configuration
-- [[Role Management](https://claude.ai/chat/Role-Management)](Role-Management) - User permissions and roles
-- [[Backup & Restore](https://claude.ai/chat/Backup-Restore)](Backup-Restore) - Data management
+- [Database Setup](https://github.com/dawidolko/TaskApp-JavaFX/wiki/Getting-Started#database-mariadb-mode) - SQL configuration and migration
+- [Application Settings](https://github.com/dawidolko/TaskApp-JavaFX/wiki/Deployment#environment-variables) - System configuration
+- [Role Management](https://github.com/dawidolko/TaskApp-JavaFX/wiki/FAQ#how-do-roles-map-to-dashboards) - User permissions and roles
+- [Backup & Restore](https://github.com/dawidolko/TaskApp-JavaFX/tree/main/SQL) - Data management
 
 ---
 
@@ -138,6 +140,8 @@ Feature | Description | User Roles
 - **Global settings configuration**
 - **Advanced reporting capabilities**
 
+![Administrator dashboard with the table of all tasks](https://raw.githubusercontent.com/dawidolko/TaskApp-JavaFX/main/GUI/IMG/DashboardAdmin.png)
+
 ### 🟡 **Manager**
 - **Team oversight** and management
 - **Task assignment** and tracking
@@ -145,12 +149,16 @@ Feature | Description | User Roles
 - **Team-specific reporting**
 - **Limited user management** (within teams)
 
+![Manager dashboard with the table of own tasks](https://raw.githubusercontent.com/dawidolko/TaskApp-JavaFX/main/GUI/IMG/ManagerDashboard.png)
+
 ### 🟢 **User/Employee**
 - **Personal task management**
 - **Profile editing** and settings
 - **Task status updates**
 - **Basic reporting** (personal tasks)
 - **Time tracking** and progress updates
+
+![User dashboard with own tasks, comments and attachments](https://raw.githubusercontent.com/dawidolko/TaskApp-JavaFX/main/GUI/IMG/UserDashboard.png)
 
 ---
 
@@ -217,17 +225,17 @@ This project is developed as part of the **Team Programming** course with the fo
 ## 📞 Support & Resources
 
 ### 🆘 **Need Help?**
-- Check the [[FAQ](https://claude.ai/chat/FAQ)](FAQ) for common questions
-- Browse [[Troubleshooting](https://claude.ai/chat/Troubleshooting)](Troubleshooting) for known issues
-- Review [[Code Examples](https://claude.ai/chat/Code-Examples)](Code-Examples) for implementation details
+- Check the [FAQ](https://github.com/dawidolko/TaskApp-JavaFX/wiki/FAQ) for common questions
+- Browse [Troubleshooting](https://github.com/dawidolko/TaskApp-JavaFX/wiki/FAQ) for known issues
+- Review [Code Examples](https://github.com/dawidolko/TaskApp-JavaFX/tree/main/CODE/App/src/main/java) for implementation details
 
 ### 📚 **Additional Resources**
-- [[JavaFX Documentation](https://openjfx.io/javadoc/17/)](https://openjfx.io/javadoc/17/)
-- [[Maven Build Guide](https://maven.apache.org/guides/)](https://maven.apache.org/guides/)
-- [[SQL Best Practices](https://www.sqlstyle.guide/)](https://www.sqlstyle.guide/)
+- [JavaFX Documentation](https://openjfx.io/javadoc/17/)
+- [Maven Build Guide](https://maven.apache.org/guides/)
+- [SQL Best Practices](https://www.sqlstyle.guide/)
 
 ### 🐛 **Report Issues**
-Found a bug or have a feature request? Please check our [[Issues](https://github.com/your-repo/issues)](https://github.com/your-repo/issues) page.
+Found a bug or have a feature request? Please check our [Issues](https://github.com/dawidolko/TaskApp-JavaFX/issues) page.
 
 ---
 

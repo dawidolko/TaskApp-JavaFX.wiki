@@ -35,6 +35,8 @@ mvn clean javafx:run
 
 The wrapper works the same way: `./mvnw clean javafx:run` (or `mvnw.cmd` on Windows).
 
+![Login window: user name, password and the sign-in button](https://raw.githubusercontent.com/dawidolko/TaskApp-JavaFX/main/GUI/IMG/Login.png)
+
 ## Build
 
 ```bash
